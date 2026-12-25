@@ -77,12 +77,14 @@ class _MyHomePageState extends State<MyHomePage> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          AspectRatio(
-            aspectRatio: 4 / 3,
+          Container(
+            width: double.infinity,
+            height: 280.0,
+            color: const Color(0xFFF5F5F5),
             child: Image(
               image: AssetImage(item.imageUrl),
-              width: double.infinity,
-              fit: BoxFit.cover,
+              fit: BoxFit.contain,
+              alignment: Alignment.center,
             ),
           ),
           Padding(

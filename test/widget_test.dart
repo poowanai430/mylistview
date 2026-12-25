@@ -4,7 +4,11 @@ import 'package:mylistview/Model/uniqlo.dart';
 import 'package:mylistview/main.dart';
 
 void main() {
-  testWidgets('Uniqlo App displays product list', (WidgetTester tester) async {
+  testWidgets('Uniqlo App displays 20 product items in ListView', (
+    WidgetTester tester,
+  ) async {
+    expect(Uniqlo.samples.length, 20);
+
     await tester.pumpWidget(const UniqloApp());
 
     // Verify AppBar title
